@@ -1,0 +1,51 @@
+body {
+font-family: Arial;
+background: #f2f2f2;
+}
+
+header {
+background: lightcoral;
+color: white;
+padding: 10px;
+text-align: center;
+}
+
+nav a {
+color: white;
+margin: 10px;
+text-decoration: none;
+transition: 0.3s;
+}
+
+
+nav a:hover {
+color: red;
+}
+
+.grid {
+display: grid;
+grid-template-columns: 1fr 1fr 1fr;
+gap: 10px;
+}
+
+.kartica {
+background: white;
+padding: 10px;
+}
+
+
+.slika {
+width: 100%;
+transition: 0.5s;
+}
+
+.slika:hover {
+transform: scale(1.1);
+}
+
+@media(max-width: 600px) {
+.grid {
+grid-template-columns: 1fr;
+}
+
+}
